@@ -1,0 +1,8 @@
+INDEX VERSION 1.134+C:\Users\aronq\Desktop\proyectos eclipse\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1843397388.index
+4025120407.index
+1779614518.index
+1934745937.index
+1864114772.index
+1959048404.index
